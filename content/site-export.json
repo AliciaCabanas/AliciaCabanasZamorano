@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-12T18:30:26.544Z",
+  "exportedAt": "2026-12-12T18:32:00.895Z",
   "config": {
     "siteName": "WebAppHub Studio",
     "tagline": "Portafolio editorial y bloques interactivos sin ruido.",
@@ -157,16 +157,5 @@
       "updatedAt": "2026-12-12T17:35:01.064Z"
     }
   ],
-  "media": [
-    {
-      "id": "media-0d22efa1",
-      "filename": "1797096381181-ConstanciaParticipacionTalleresGameJamSAITC.webp",
-      "url": "/uploads/1797096381181-ConstanciaParticipacionTalleresGameJamSAITC.webp",
-      "mimeType": "image/webp",
-      "width": 2000,
-      "height": 1545,
-      "altText": "",
-      "createdAt": "2026-12-12T17:26:23.204Z"
-    }
-  ]
+  "media": []
 }
