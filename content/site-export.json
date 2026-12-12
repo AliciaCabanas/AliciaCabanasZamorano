@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-12T17:35:01.065Z",
+  "config": {
+    "siteName": "WebAppHub Studio",
+    "tagline": "Portafolio editorial y bloques interactivos sin ruido.",
+    "favicon": "",
+    "baseUrl": "",
+    "theme": {
+      "preset": "editorial-paper"
+    },
+    "nav": {
+      "preset": "minimal-pill-morph",
+      "brandLabel": "WebAppHub",
+      "links": [
+        {
+          "label": "Inicio",
+          "href": "/",
+          "previewSummary": "Portada principal del sitio"
+        },
+        {
+          "label": "Proyectos",
+          "href": "/proyectos",
+          "previewSummary": "Casos de estudio y trabajo seleccionado"
+        }
+      ],
+      "cta": {
+        "label": "Contacto",
+        "href": "#contacto"
+      }
+    },
+    "motion": {
+      "pace": "editorial",
+      "reveal": "mask-wipe",
+      "pulseConfirm": true,
+      "iconBlurSwap": true,
+      "sharedElement": true,
+      "rubberBand": true,
+      "scrollSnap": true
+    },
+    "footer": {
+      "note": "Construido con WebAppHub",
+      "links": [
+        {
+          "label": "Admin",
+          "href": "/admin"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-12T12:00:00.000Z"
+  },
+  "pages": [
+    {
+      "id": "page-home",
+      "slug": "",
+      "title": "Inicio",
+      "description": "Portada principal de WebAppHub.",
+      "ogImage": "",
+      "status": "published",
+      "blocks": [
+        {
+          "id": "hero-1",
+          "type": "hero",
+          "visible": true,
+          "props": {
+            "headline": "Diseño editorial bajo control",
+            "subtitle": "Bloques estructurados, navegación componible y despliegue dual sin dependencias ocultas.",
+            "primaryCtaLabel": "Ver proyectos",
+            "primaryCtaHref": "/proyectos"
+          }
+        },
+        {
+          "id": "gallery-8cb7af34",
+          "type": "gallery",
+          "visible": true,
+          "props": {
+            "title": "Selección visual",
+            "caption": "",
+            "layout": "grid",
+            "items": [
+              {
+                "url": "/uploads/1797096381181-ConstanciaParticipacionTalleresGameJamSAITC.webp",
+                "alt": "",
+                "caption": ""
+              }
+            ]
+          }
+        }
+      ],
+      "publishedBlocks": [
+        {
+          "id": "hero-1",
+          "type": "hero",
+          "visible": true,
+          "props": {
+            "headline": "Diseño editorial bajo control",
+            "subtitle": "Bloques estructurados, navegación componible y despliegue dual sin dependencias ocultas.",
+            "primaryCtaLabel": "Ver proyectos",
+            "primaryCtaHref": "/proyectos"
+          }
+        },
+        {
+          "id": "gallery-8cb7af34",
+          "type": "gallery",
+          "visible": true,
+          "props": {
+            "title": "Selección visual",
+            "caption": "",
+            "layout": "grid",
+            "items": [
+              {
+                "url": "/uploads/1797096381181-ConstanciaParticipacionTalleresGameJamSAITC.webp",
+                "alt": "",
+                "caption": ""
+              }
+            ]
+          }
+        }
+      ],
+      "updatedAt": "2026-12-12T17:26:32.240Z"
+    },
+    {
+      "id": "page-b178eec8",
+      "slug": "proyectos",
+      "title": "Proyectos",
+      "description": "",
+      "ogImage": "",
+      "status": "draft",
+      "blocks": [
+        {
+          "id": "hero-mxkop263",
+          "type": "hero",
+          "visible": true,
+          "props": {
+            "headline": "Proyectos",
+            "subtitle": ""
+          }
+        }
+      ],
+      "publishedBlocks": [],
+      "updatedAt": "2026-12-12T17:23:50.716Z"
+    },
+    {
+      "id": "page-5701bf05",
+      "slug": "contacto",
+      "title": "Contacto",
+      "description": "",
+      "ogImage": "",
+      "status": "draft",
+      "blocks": [
+        {
+          "id": "hero-mxkp3fev",
+          "type": "hero",
+          "visible": true,
+          "props": {
+            "headline": "Contacto",
+            "subtitle": ""
+          }
+        }
+      ],
+      "publishedBlocks": [],
+      "updatedAt": "2026-12-12T17:35:01.064Z"
+    }
+  ],
+  "media": [
+    {
+      "id": "media-0d22efa1",
+      "filename": "1797096381181-ConstanciaParticipacionTalleresGameJamSAITC.webp",
+      "url": "/uploads/1797096381181-ConstanciaParticipacionTalleresGameJamSAITC.webp",
+      "mimeType": "image/webp",
+      "width": 2000,
+      "height": 1545,
+      "altText": "",
+      "createdAt": "2026-12-12T17:26:23.204Z"
+    }
+  ]
+}
