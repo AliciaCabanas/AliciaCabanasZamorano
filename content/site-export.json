@@ -1,16 +1,26 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-12T18:26:23.242Z",
+  "exportedAt": "2026-12-12T18:30:26.544Z",
   "config": {
     "siteName": "WebAppHub Studio",
     "tagline": "Portafolio editorial y bloques interactivos sin ruido.",
     "favicon": "",
     "baseUrl": "",
     "theme": {
-      "preset": "editorial-paper"
+      "preset": "custom",
+      "custom": {
+        "bg": "#1a2c51",
+        "surface": "#1d6ce2",
+        "textPrimary": "#f0f0f0",
+        "accent": "#156cef",
+        "accentText": "#ffffff",
+        "radiusControl": 8,
+        "radiusCard": 12,
+        "containerMax": 1280
+      }
     },
     "nav": {
-      "preset": "minimal-pill-morph",
+      "preset": "interactive-preview-morph",
       "brandLabel": "WebAppHub",
       "links": [
         {
@@ -49,7 +59,7 @@
         }
       ]
     },
-    "updatedAt": "2026-12-12T12:00:00.000Z"
+    "updatedAt": "2026-12-12T18:30:26.544Z"
   },
   "pages": [
     {
