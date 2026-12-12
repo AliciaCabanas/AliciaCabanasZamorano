@@ -35,9 +35,9 @@ jobs:
         env:
           STATIC_EXPORT: "true"
           NEXT_PUBLIC_DEPLOY_MODE: github
-          NEXT_PUBLIC_GITHUB_REPO: username/reponame
+          NEXT_PUBLIC_GITHUB_REPO: AliciaCabanas/AliciaCabanasZamorano
           NEXT_PUBLIC_GITHUB_BRANCH: main
-          NEXT_PUBLIC_BASE_PATH: /reponame
+          NEXT_PUBLIC_BASE_PATH: /AliciaCabanasZamorano
           NEXT_TELEMETRY_DISABLED: "1"
         run: npm run build:static
 
